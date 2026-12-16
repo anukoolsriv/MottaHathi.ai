@@ -8,3 +8,7 @@ import { Config } from "@remotion/cli/config";
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
+
+// Optional: use an existing Chrome instead of downloading one
+// (e.g. REMOTION_BROWSER_EXECUTABLE=/usr/bin/google-chrome).
+Config.setBrowserExecutable(process.env.REMOTION_BROWSER_EXECUTABLE ?? null);
